@@ -1,0 +1,8 @@
+{
+  "name": "SubjectMaster AI Quiz",
+  "description": "Generate custom quizzes on any subject using Gemini AI. Test your knowledge with dynamically created questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
